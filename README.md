@@ -85,11 +85,4 @@ npm.cmd run dev
 
 Open `http://127.0.0.1:5173`.
 
-## Hackathon Notes
 
-- No Google Maps key is needed. The frontend uses Leaflet with OpenStreetMap tiles.
-- No hardware is required. Ambulance GPS, traffic signals, traffic density, and nearby vehicles are simulated.
-- The optional AI feature is implemented as a lightweight traffic-density simulation that can be replaced with OpenCV/YOLO later.
-- Multiple ambulances are represented in the backend model, with priority sorting by severity and distance-to-hospital. The dashboard shows the active priority queue.
-- Route optimization is simulated through three route options: direct green corridor, adaptive bypass, and signal holding pattern.
-- The operator override button can force all corridor signals into preemption mode for demo and emergency-control scenarios.
