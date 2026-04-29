@@ -1,0 +1,19 @@
+{
+  "city": "Bengaluru",
+  "triggerRadiusMeters": 500,
+  "hospital": { "lat": 12.9538, "lng": 77.6415 },
+  "route": [
+    { "lat": 12.9328, "lng": 77.6222, "label": "City Ambulance Base" },
+    { "lat": 12.9379, "lng": 77.6269, "label": "Forum Junction" },
+    { "lat": 12.9408, "lng": 77.6297, "label": "Sony World Signal" },
+    { "lat": 12.9448, "lng": 77.6337, "label": "Domlur Link Signal" },
+    { "lat": 12.9495, "lng": 77.6377, "label": "Indiranagar Approach" },
+    { "lat": 12.9538, "lng": 77.6415, "label": "CityCare Hospital" }
+  ],
+  "intersections": [
+    { "id": "SIG-101", "name": "Forum Junction", "lat": 12.9379, "lng": 77.6269 },
+    { "id": "SIG-102", "name": "Sony World Signal", "lat": 12.9408, "lng": 77.6297 },
+    { "id": "SIG-103", "name": "Domlur Link Signal", "lat": 12.9448, "lng": 77.6337 },
+    { "id": "SIG-104", "name": "Indiranagar Approach", "lat": 12.9495, "lng": 77.6377 }
+  ]
+}
